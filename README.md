@@ -66,6 +66,18 @@ Atualmente, venho aprofundando meus conhecimentos em APIs REST, bancos de dados 
 
 ---
 
+## 📊 Estatísticas do GitHub
+
+<div align="center">
+
+<img src="./profile/stats.svg" height="180" alt="GitHub Stats">
+
+<img src="./profile/top-langs.svg" height="180" alt="Top 5 Linguagens">
+
+</div>
+
+---
+
 ## 🚀 Projeto em destaque
 
 | Projeto | Descrição | Tecnologias |
