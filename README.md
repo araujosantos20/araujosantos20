@@ -87,11 +87,11 @@ Atualmente, venho aprofundando meus conhecimentos em APIs REST, bancos de dados 
 
 ---
 
-## 🚀 Projeto em destaque
+## 🚀 Projetos em destaque
 
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| [Logística API](https://github.com/araujosantos20/logisticaAPI) | API REST para gestão logística, com cadastro de recursos, controle de estoque por armazém e movimentações. | Java, Spring Boot, PostgreSQL, Docker, Flyway |
+| Projeto | Descrição | Tecnologias | Status |
+|---|---|---|---|
+| [Logística API](https://github.com/araujosantos20/logisticaAPI) | API REST para gestão logística, com cadastro de recursos, controle de estoque por armazém e movimentações. | Java, Spring Boot, PostgreSQL, Docker, Flyway | 🟡 Em andamento |
 
 ---
 
