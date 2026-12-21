@@ -1,24 +1,87 @@
-### Welcome my profile GitHub, my name's Mateus dos Santos, and I'm 22 years old.
 
-- 🌱 Focando totalmente em Java, Lógica de Programação e Banco de Dados.
-- 👨‍🎓 Atualmente cursando Análise e Desenvolvimento de Sistemas na Unicid
-- ✉ Contato por email: mateus.sanjo@gmail.com
+<div align="center">
 
-  [![DIO](https://img.shields.io/badge/Meu_perfil_DIO-2f86f2?style=for-the-badge)](https://web.dio.me/users/mateus_sanjo20?tab=achievements)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/https://www.linkedin.com/in/mateus-sanjo/)
+# Mateus dos Santos Araujo
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=araujosantos20&theme=transparent&bg_color=000&border_color=30A3DC&show_icons=true&icon_color=e3751b&title_color=f7df1e&text_color=8bbc7a)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra&layout=donut&theme=transparent&bg_color=000&border_color=30A3DC&show_icons=true&icon_color=e3751b&title_color=f7d71e&text_color=8bbc7a)](https://github.com/anuraghazra/github-readme-stats)
+**Desenvolvedor Backend Java | Análise e Desenvolvimento de Sistemas**
 
-## Conhecimentos em:
+Formado em Análise e Desenvolvimento de Sistemas (ADS) | 22 anos
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
+Tenho foco no desenvolvimento Backend com Java e Spring Boot, buscando transformar problemas reais em soluções através da programação.
 
-<picture align="center">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mari4souza/mari4souza/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mari4souza/mari4souza/output/github-contribution-grid-snake-dark.svg">
-  <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/mari4souza/mari4souza/output/github-contribution-grid-snake.svg">
+Atualmente, venho aprofundando meus conhecimentos em APIs REST, bancos de dados relacionais, Docker e arquitetura de aplicações.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mateus%20Sanjo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mateus-sanjo/)
+[![DIO](https://img.shields.io/badge/DIO-Meu%20perfil-2F86F2?style=for-the-badge)](https://web.dio.me/users/mateus_sanjo20?tab=achievements)
+[![Email](https://img.shields.io/badge/Email-Contato-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mateus.sanjo20@gmail.com)
+
+</div>
+
+---
+
+## 🧰 Tecnologias e ferramentas
+
+### 💻 Backend e desenvolvimento
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+
+### 🗄️ Bancos de dados e infraestrutura
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway&logoColor=white)
+
+### 🛠️ Ferramentas de desenvolvimento
+
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+### 📊 Dados e produtividade
+
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge&logo=microsoft&logoColor=white)
+
+---
+
+## 🐍 Minhas contribuições
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/araujosantos20/araujosantos20/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/araujosantos20/araujosantos20/output/github-contribution-grid-snake.svg">
+  <img alt="Animação da cobrinha com as contribuições do GitHub" src="https://raw.githubusercontent.com/araujosantos20/araujosantos20/output/github-contribution-grid-snake.svg">
 </picture>
 
+</div>
+
+---
+
+## 🚀 Projeto em destaque
+
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| [Logística API](https://github.com/araujosantos20/logisticaAPI) | API REST para gestão logística, com cadastro de recursos, controle de estoque por armazém e movimentações. | Java, Spring Boot, PostgreSQL, Docker, Flyway |
+
+---
+
+## 📫 Contato
+
+- **LinkedIn:** [linkedin.com/in/mateus-sanjo](https://www.linkedin.com/in/mateus-sanjo/)
+- **GitHub:** [github.com/araujosantos20](https://github.com/araujosantos20)
+- **E-mail:** mateus.sanjo20@gmail.com
+
+<div align="center">
+
+*Em constante aprendizado, construindo projetos e evoluindo como desenvolvedor Backend Java.*
+
+</div>
